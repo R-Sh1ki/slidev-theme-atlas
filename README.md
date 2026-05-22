@@ -7,6 +7,8 @@
 <p align="center">
   <img alt="Slidev Theme" src="https://img.shields.io/badge/Slidev-Theme-0ea5e9?style=flat-square" />
   <img alt="Presentation Style" src="https://img.shields.io/badge/Style-Academic%20%26%20Technical-334155?style=flat-square" />
+  <img alt="npm version" src="https://img.shields.io/npm/v/slidev-theme-atlas?style=flat-square" />
+  <img alt="npm downloads" src="https://img.shields.io/npm/dm/slidev-theme-atlas?style=flat-square" />
   <img alt="License" src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" />
 </p>
 
@@ -162,7 +164,6 @@ end_items:
   - [Website, website, atlas.example.com]
   - [ATLAS LAB, wechat, /assets/atlas-test-qrcode.png]
 ---
-
 # Thank you for listening!
 
 ## Question & Discussion
