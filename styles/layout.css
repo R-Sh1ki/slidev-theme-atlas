@@ -176,7 +176,10 @@ html.dark .slidev-layout {
 .slidev-layout h3,
 .slidev-layout h4,
 .slidev-layout h5,
-.slidev-layout h6 { @apply text-[var(--atlas-scheme-heading)]; }
+.slidev-layout h6 {
+  @apply text-[var(--atlas-scheme-heading)];
+  margin-inline: 0;
+}
 
 /* spacing after headings for block-like elements */
 .slidev-layout :is(h2, h3, h4, h5, h6, p, ul, ol) + :is(
